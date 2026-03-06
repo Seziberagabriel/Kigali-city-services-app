@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Firebase configuration values copied from google-services.json -->
+    <string name="google_app_id">1:117030542494:android:24dd80412c1b492f902f8f</string>
+    <string name="google_api_key">AIzaSyCIyt2S0nwBBviDhXKlgp0TOdqgMrXVUCk</string>
+    <string name="firebase_database_url" translatable="false"></string>
+    <string name="gcm_defaultSenderId">117030542494</string>
+    <string name="google_storage_bucket">kigalicityservicesapp.firebasestorage.app</string>
+    <string name="project_id">kigalicityservicesapp</string>
+</resources>

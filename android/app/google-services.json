@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "117030542494",
+    "project_id": "kigalicityservicesapp",
+    "storage_bucket": "kigalicityservicesapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117030542494:android:24dd80412c1b492f902f8f",
+        "android_client_info": {
+          "package_name": "com.example.kigalicityservicesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIyt2S0nwBBviDhXKlgp0TOdqgMrXVUCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
